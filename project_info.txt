@@ -1,0 +1,4 @@
+My first Google ADK and MCP project.
+
+This project connects Filesystem MCP
+and GitHub MCP to an AI agent.
